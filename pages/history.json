@@ -1,0 +1,1019 @@
+{
+ "schema": 1,
+ "pages": {
+  "disasters": [
+   {
+    "dataTime": "2026-12-04T16:32:30Z",
+    "values": {
+     "alerted": 0,
+     "current": 129
+    }
+   },
+   {
+    "dataTime": "2026-12-04T18:50:03Z",
+    "values": {
+     "alerted": 0,
+     "current": 129
+    }
+   },
+   {
+    "dataTime": "2026-12-04T19:06:21Z",
+    "values": {
+     "alerted": 0,
+     "current": 129
+    }
+   },
+   {
+    "dataTime": "2026-12-04T19:20:18Z",
+    "values": {
+     "alerted": 0,
+     "current": 129
+    }
+   },
+   {
+    "dataTime": "2026-12-04T20:10:11Z",
+    "values": {
+     "alerted": 0,
+     "current": 131
+    }
+   },
+   {
+    "dataTime": "2026-12-04T20:36:11Z",
+    "values": {
+     "alerted": 0,
+     "current": 131
+    }
+   },
+   {
+    "dataTime": "2026-12-04T22:26:11Z",
+    "values": {
+     "alerted": 0,
+     "current": 131
+    }
+   },
+   {
+    "dataTime": "2026-12-04T22:35:27Z",
+    "values": {
+     "alerted": 0,
+     "current": 131
+    }
+   },
+   {
+    "dataTime": "2026-12-04T23:04:02Z",
+    "values": {
+     "alerted": 0,
+     "current": 131
+    }
+   },
+   {
+    "dataTime": "2026-12-04T23:35:18Z",
+    "values": {
+     "alerted": 0,
+     "current": 131
+    }
+   },
+   {
+    "dataTime": "2026-12-05T00:10:07Z",
+    "values": {
+     "alerted": 0,
+     "current": 106
+    }
+   },
+   {
+    "dataTime": "2026-12-05T00:41:55Z",
+    "values": {
+     "alerted": 0,
+     "current": 106
+    }
+   },
+   {
+    "dataTime": "2026-12-05T01:21:53Z",
+    "values": {
+     "alerted": 0,
+     "current": 106
+    }
+   },
+   {
+    "dataTime": "2026-12-05T02:05:22Z",
+    "values": {
+     "alerted": 0,
+     "current": 106
+    }
+   },
+   {
+    "dataTime": "2026-12-05T02:20:43Z",
+    "values": {
+     "alerted": 0,
+     "current": 101
+    }
+   },
+   {
+    "dataTime": "2026-12-05T02:50:22Z",
+    "values": {
+     "alerted": 0,
+     "current": 101
+    }
+   },
+   {
+    "dataTime": "2026-12-05T03:28:23Z",
+    "values": {
+     "alerted": 0,
+     "current": 100
+    }
+   },
+   {
+    "dataTime": "2026-12-05T04:09:46Z",
+    "values": {
+     "alerted": 0,
+     "current": 100
+    }
+   },
+   {
+    "dataTime": "2026-12-05T04:50:26Z",
+    "values": {
+     "alerted": 0,
+     "current": 98
+    }
+   },
+   {
+    "dataTime": "2026-12-05T05:09:18Z",
+    "values": {
+     "alerted": 0,
+     "current": 98
+    }
+   },
+   {
+    "dataTime": "2026-12-05T05:47:32Z",
+    "values": {
+     "alerted": 0,
+     "current": 98
+    }
+   },
+   {
+    "dataTime": "2026-12-05T05:57:08Z",
+    "values": {
+     "alerted": 0,
+     "current": 98
+    }
+   },
+   {
+    "dataTime": "2026-12-05T06:45:45Z",
+    "values": {
+     "alerted": 0,
+     "current": 97
+    }
+   },
+   {
+    "dataTime": "2026-12-05T07:06:46Z",
+    "values": {
+     "alerted": 0,
+     "current": 97
+    }
+   },
+   {
+    "dataTime": "2026-12-05T07:49:41Z",
+    "values": {
+     "alerted": 0,
+     "current": 97
+    }
+   },
+   {
+    "dataTime": "2026-12-05T08:09:58Z",
+    "values": {
+     "alerted": 0,
+     "current": 97
+    }
+   },
+   {
+    "dataTime": "2026-12-05T08:35:10Z",
+    "values": {
+     "alerted": 0,
+     "current": 108
+    }
+   },
+   {
+    "dataTime": "2026-12-05T09:35:13Z",
+    "values": {
+     "alerted": 0,
+     "current": 108
+    }
+   },
+   {
+    "dataTime": "2026-12-05T10:06:43Z",
+    "values": {
+     "alerted": 0,
+     "current": 108
+    }
+   },
+   {
+    "dataTime": "2026-12-05T10:20:48Z",
+    "values": {
+     "alerted": 0,
+     "current": 108
+    }
+   },
+   {
+    "dataTime": "2026-12-05T10:58:43Z",
+    "values": {
+     "alerted": 0,
+     "current": 108
+    }
+   },
+   {
+    "dataTime": "2026-12-05T11:21:10Z",
+    "values": {
+     "alerted": 0,
+     "current": 108
+    }
+   },
+   {
+    "dataTime": "2026-12-05T12:09:57Z",
+    "values": {
+     "alerted": 0,
+     "current": 111
+    }
+   },
+   {
+    "dataTime": "2026-12-05T12:29:46Z",
+    "values": {
+     "alerted": 0,
+     "current": 112
+    }
+   },
+   {
+    "dataTime": "2026-12-05T12:49:40Z",
+    "values": {
+     "alerted": 0,
+     "current": 112
+    }
+   },
+   {
+    "dataTime": "2026-12-05T13:10:59Z",
+    "values": {
+     "alerted": 0,
+     "current": 112
+    }
+   },
+   {
+    "dataTime": "2026-12-05T13:34:51Z",
+    "values": {
+     "alerted": 0,
+     "current": 112
+    }
+   },
+   {
+    "dataTime": "2026-12-05T14:05:20Z",
+    "values": {
+     "alerted": 0,
+     "current": 112
+    }
+   },
+   {
+    "dataTime": "2026-12-05T14:36:09Z",
+    "values": {
+     "alerted": 0,
+     "current": 112
+    }
+   },
+   {
+    "dataTime": "2026-12-05T15:49:24Z",
+    "values": {
+     "alerted": 0,
+     "current": 112
+    }
+   },
+   {
+    "dataTime": "2026-12-05T16:09:56Z",
+    "values": {
+     "alerted": 0,
+     "current": 112
+    }
+   },
+   {
+    "dataTime": "2026-12-05T16:33:57Z",
+    "values": {
+     "alerted": 0,
+     "current": 112
+    }
+   },
+   {
+    "dataTime": "2026-12-05T17:09:34Z",
+    "values": {
+     "alerted": 0,
+     "current": 112
+    }
+   },
+   {
+    "dataTime": "2026-12-05T19:06:37Z",
+    "values": {
+     "alerted": 0,
+     "current": 112
+    }
+   },
+   {
+    "dataTime": "2026-12-05T20:07:03Z",
+    "values": {
+     "alerted": 0,
+     "current": 116
+    }
+   },
+   {
+    "dataTime": "2026-12-05T20:48:24Z",
+    "values": {
+     "alerted": 0,
+     "current": 120
+    }
+   },
+   {
+    "dataTime": "2026-12-05T21:08:43Z",
+    "values": {
+     "alerted": 0,
+     "current": 120
+    }
+   },
+   {
+    "dataTime": "2026-12-05T22:46:32Z",
+    "values": {
+     "alerted": 0,
+     "current": 120
+    }
+   }
+  ],
+  "launches": [
+   {
+    "dataTime": "2026-12-03T20:50:56Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-03T21:50:54Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-03T22:50:59Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-03T23:50:53Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T00:51:01Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T01:51:06Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T02:51:06Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T03:51:08Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T04:52:59Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T06:00:23Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T07:00:58Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T08:00:34Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T09:00:34Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T10:00:26Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T12:10:56Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T13:13:29Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T14:20:26Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T15:20:20Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T16:20:20Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T17:20:19Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T18:20:21Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T19:20:30Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T20:20:21Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T21:20:23Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-04T22:20:21Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T00:23:06Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T01:32:29Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T02:31:48Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T03:31:02Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T04:30:58Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T05:30:58Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T06:31:10Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T07:30:58Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T08:30:58Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T09:30:59Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T10:32:28Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T11:40:29Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T12:40:13Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T13:40:12Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T14:40:20Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T15:40:12Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T16:50:57Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T17:50:41Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T18:50:50Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T19:50:34Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T20:50:52Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T21:50:49Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   },
+   {
+    "dataTime": "2026-12-05T22:50:49Z",
+    "values": {
+     "in30": 30,
+     "upcoming": 30
+    }
+   }
+  ],
+  "starlink": [
+   {
+    "dataTime": "2026-12-01T09:50:22Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11180
+    }
+   },
+   {
+    "dataTime": "2026-12-01T11:50:23Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11180
+    }
+   },
+   {
+    "dataTime": "2026-12-01T13:50:23Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11180
+    }
+   },
+   {
+    "dataTime": "2026-12-01T15:50:21Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11180
+    }
+   },
+   {
+    "dataTime": "2026-12-01T17:50:23Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11180
+    }
+   },
+   {
+    "dataTime": "2026-12-01T19:50:19Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11180
+    }
+   },
+   {
+    "dataTime": "2026-12-01T21:50:32Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11180
+    }
+   },
+   {
+    "dataTime": "2026-12-01T23:53:05Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11181
+    }
+   },
+   {
+    "dataTime": "2026-12-02T02:00:41Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11181
+    }
+   },
+   {
+    "dataTime": "2026-12-02T04:00:36Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11181
+    }
+   },
+   {
+    "dataTime": "2026-12-02T06:01:21Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11181
+    }
+   },
+   {
+    "dataTime": "2026-12-02T08:10:22Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11181
+    }
+   },
+   {
+    "dataTime": "2026-12-02T10:11:08Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11181
+    }
+   },
+   {
+    "dataTime": "2026-12-02T12:10:21Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11181
+    }
+   },
+   {
+    "dataTime": "2026-12-02T14:10:21Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11181
+    }
+   },
+   {
+    "dataTime": "2026-12-03T02:30:20Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11180
+    }
+   },
+   {
+    "dataTime": "2026-12-03T04:30:20Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11180
+    }
+   },
+   {
+    "dataTime": "2026-12-03T06:30:23Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11180
+    }
+   },
+   {
+    "dataTime": "2026-12-03T08:30:21Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11180
+    }
+   },
+   {
+    "dataTime": "2026-12-03T10:30:24Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-03T12:30:23Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-03T14:30:57Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-03T16:30:24Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-03T18:30:29Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-03T20:30:32Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-03T22:30:22Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-04T00:30:35Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-04T02:30:18Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-04T06:40:19Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-04T08:40:23Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-04T10:40:18Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-04T12:40:43Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-04T14:40:23Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-04T16:40:26Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-04T18:40:21Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11179
+    }
+   },
+   {
+    "dataTime": "2026-12-04T20:40:27Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11178
+    }
+   },
+   {
+    "dataTime": "2026-12-04T22:40:21Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11178
+    }
+   },
+   {
+    "dataTime": "2026-12-05T00:40:19Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11178
+    }
+   },
+   {
+    "dataTime": "2026-12-05T02:40:20Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11178
+    }
+   },
+   {
+    "dataTime": "2026-12-05T04:40:19Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11178
+    }
+   },
+   {
+    "dataTime": "2026-12-05T06:40:19Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11178
+    }
+   },
+   {
+    "dataTime": "2026-12-05T10:50:18Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11178
+    }
+   },
+   {
+    "dataTime": "2026-12-05T12:50:23Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11178
+    }
+   },
+   {
+    "dataTime": "2026-12-05T14:50:19Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11178
+    }
+   },
+   {
+    "dataTime": "2026-12-05T16:50:28Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11178
+    }
+   },
+   {
+    "dataTime": "2026-12-05T18:50:20Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11178
+    }
+   },
+   {
+    "dataTime": "2026-12-05T20:50:23Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11176
+    }
+   },
+   {
+    "dataTime": "2026-12-05T22:50:18Z",
+    "values": {
+     "last30": 26,
+     "starlink": 11176
+    }
+   }
+  ]
+ }
+}
