@@ -1,0 +1,417 @@
+{
+ "feeds": {
+  "aurora": {
+   "checkedAt": "2026-12-19T13:00:18Z",
+   "cond": {
+    "main": {
+     "etag": "W/\"e046e-662fc2f2756e2\"",
+     "expires": "2026-12-19T13:00:47Z",
+     "lastModified": "Sat, 19 Dec 2026 12:58:42 GMT"
+    }
+   },
+   "count": 16599,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2026-12-19T13:00:18Z",
+   "files": {
+    "aurora.bin": "aurora/20261219T130018Z/aurora.bin",
+    "aurora.json": "aurora/20261219T130018Z/aurora.json"
+   },
+   "lastAttempt": "2026-12-19T13:00:17Z",
+   "nextTryAt": "2026-12-19T13:14:18Z",
+   "note": "",
+   "sizes": {
+    "aurora.bin": 65160,
+    "aurora.json": 72
+   },
+   "sourceTime": "2026-12-19T12:52:00Z",
+   "status": "ok",
+   "version": "20261219T130018Z"
+  },
+  "catalogue": {
+   "cond": {
+    "satcat:active": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:resource": {},
+    "satcat:weather": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    }
+   },
+   "error": "TimeoutError: The read operation timed out",
+   "failures": 1,
+   "lastAttempt": "2026-12-18T20:00:38Z",
+   "nextTryAt": "2026-12-19T20:02:45Z",
+   "status": "failing"
+  },
+  "closeapproaches": {
+   "checkedAt": "2026-12-19T08:10:53Z",
+   "cond": {
+    "main": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    }
+   },
+   "count": 39,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2026-12-19T08:10:53Z",
+   "files": {
+    "closeapproaches.json": "closeapproaches/20261219T081053Z/closeapproaches.json"
+   },
+   "lastAttempt": "2026-12-19T08:10:53Z",
+   "nextTryAt": "2026-12-19T14:09:53Z",
+   "note": "closest: 2026 YP at 1.39 lunar distances",
+   "sizes": {
+    "closeapproaches.json": 8107
+   },
+   "sourceTime": "2026-12-19T08:10:53Z",
+   "status": "ok",
+   "version": "20261219T081053Z"
+  },
+  "clouds": {
+   "checkedAt": "2026-12-19T12:11:05Z",
+   "cond": {
+    "city:london": {
+     "etag": null,
+     "expires": "2026-12-19T12:25:17Z",
+     "lastModified": "Sat, 19 Dec 2026 11:53:55 GMT"
+    },
+    "city:newyork": {
+     "etag": null,
+     "expires": "2026-12-19T12:22:38Z",
+     "lastModified": "Sat, 19 Dec 2026 11:51:25 GMT"
+    },
+    "city:pune": {
+     "etag": null,
+     "expires": "2026-12-19T12:41:09Z",
+     "lastModified": "Sat, 19 Dec 2026 12:10:58 GMT"
+    },
+    "city:sydney": {
+     "etag": null,
+     "expires": "2026-12-19T12:13:47Z",
+     "lastModified": "Sat, 19 Dec 2026 11:42:36 GMT"
+    },
+    "city:tokyo": {
+     "etag": null,
+     "expires": "2026-12-19T12:16:33Z",
+     "lastModified": "Sat, 19 Dec 2026 11:46:10 GMT"
+    },
+    "city:tromso": {
+     "etag": null,
+     "expires": "2026-12-19T12:22:21Z",
+     "lastModified": "Sat, 19 Dec 2026 11:52:10 GMT"
+    }
+   },
+   "count": 6,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2026-12-19T12:11:05Z",
+   "files": {
+    "clouds.json": "clouds/20261219T121105Z/clouds.json"
+   },
+   "lastAttempt": "2026-12-19T12:10:58Z",
+   "nextTryAt": "2026-12-19T13:10:05Z",
+   "note": "6 of 6 places refreshed",
+   "sizes": {
+    "clouds.json": 12118
+   },
+   "sourceTime": "2026-12-19T11:31:53Z",
+   "status": "ok",
+   "version": "20261219T121105Z"
+  },
+  "events": {
+   "checkedAt": "2026-12-19T11:50:52Z",
+   "cond": {
+    "Green:1": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "Green:2": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "Green:3": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "Orange;Red:1": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    }
+   },
+   "count": 300,
+   "error": "HTTP 400",
+   "failures": 2,
+   "fetchedAt": "2026-12-19T11:50:52Z",
+   "files": {
+    "events.json": "events/20261219T115052Z/events.json"
+   },
+   "lastAttempt": "2026-12-19T12:30:16Z",
+   "nextTryAt": "2026-12-19T13:00:41Z",
+   "note": "0 red, 5 orange",
+   "sizes": {
+    "events.json": 105271
+   },
+   "sourceTime": "2026-12-19T10:29:47Z",
+   "status": "failing",
+   "version": "20261219T115052Z"
+  },
+  "fires": {
+   "checkedAt": "2026-12-19T12:40:37Z",
+   "cond": {
+    "J1_VIIRS_C2_Global_24h.csv": {
+     "etag": "\"161f1f1e989096a0ac2ec252daa8e6b5\"",
+     "expires": null,
+     "lastModified": "Sat, 19 Dec 2026 12:40:21 GMT"
+    },
+    "J2_VIIRS_C2_Global_24h.csv": {
+     "etag": "\"167f73b942de60ff1ed80543ea600308\"",
+     "expires": null,
+     "lastModified": "Sat, 19 Dec 2026 11:43:10 GMT"
+    },
+    "SUOMI_VIIRS_C2_Global_24h.csv": {
+     "etag": "\"cb29b22195c2bf4c59156adbc524a594\"",
+     "expires": null,
+     "lastModified": "Thu, 12 Nov 2026 15:49:29 GMT"
+    }
+   },
+   "count": 12198,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2026-12-19T12:40:37Z",
+   "files": {
+    "fires.bin": "fires/20261219T124037Z/fires.bin",
+    "fires.json": "fires/20261219T124037Z/fires.json"
+   },
+   "lastAttempt": "2026-12-19T12:40:31Z",
+   "nextTryAt": "2026-12-19T13:39:37Z",
+   "note": "108567 detections in 12198 cells",
+   "sizes": {
+    "fires.bin": 146376,
+    "fires.json": 377
+   },
+   "sourceTime": "2026-12-19T10:00:00Z",
+   "status": "ok",
+   "version": "20261219T124037Z"
+  },
+  "kp": {
+   "checkedAt": "2026-12-19T12:40:22Z",
+   "cond": {
+    "main": {
+     "etag": "W/\"1217-662fbe8903c00\"",
+     "expires": "2026-12-19T12:40:29Z",
+     "lastModified": "Sat, 19 Dec 2026 12:38:58 GMT"
+    }
+   },
+   "count": 16,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2026-12-19T12:40:22Z",
+   "files": {
+    "kp.json": "kp/20261219T124022Z/kp.json"
+   },
+   "lastAttempt": "2026-12-19T12:40:22Z",
+   "nextTryAt": "2026-12-19T13:09:22Z",
+   "note": "",
+   "sizes": {
+    "kp.json": 604
+   },
+   "sourceTime": "2026-12-19T09:00:00Z",
+   "status": "ok",
+   "version": "20261219T124022Z"
+  },
+  "launches": {
+   "checkedAt": "2026-12-19T12:11:13Z",
+   "cond": {
+    "main": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    }
+   },
+   "count": 30,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2026-12-19T12:11:13Z",
+   "files": {
+    "launches.json": "launches/20261219T121113Z/launches.json"
+   },
+   "lastAttempt": "2026-12-19T12:11:13Z",
+   "nextTryAt": "2026-12-19T13:10:13Z",
+   "note": "next: Ariane 62 | Metop-SG B1 at 2026-12-20T00:36:00Z",
+   "sizes": {
+    "launches.json": 24134
+   },
+   "sourceTime": "2026-12-19T12:11:13Z",
+   "status": "ok",
+   "version": "20261219T121113Z"
+  },
+  "planes": {
+   "checkedAt": "2026-12-19T13:00:25Z",
+   "cond": {
+    "city:london": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "city:newyork": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "city:pune": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "city:sydney": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "city:tokyo": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "city:tromso": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    }
+   },
+   "count": 656,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2026-12-19T13:00:25Z",
+   "files": {
+    "planes.json": "planes/20261219T130025Z/planes.json"
+   },
+   "lastAttempt": "2026-12-19T13:00:18Z",
+   "nextTryAt": "2026-12-19T13:09:25Z",
+   "note": "6 of 6 places refreshed",
+   "sizes": {
+    "planes.json": 81828
+   },
+   "sourceTime": "2026-12-19T13:00:25Z",
+   "status": "ok",
+   "version": "20261219T130025Z"
+  },
+  "quakes": {
+   "checkedAt": "2026-12-19T13:00:17Z",
+   "cond": {
+    "main": {
+     "etag": null,
+     "expires": "2026-12-19T13:01:06Z",
+     "lastModified": "Sat, 19 Dec 2026 13:00:06 GMT"
+    }
+   },
+   "count": 461,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2026-12-19T13:00:17Z",
+   "files": {
+    "quakes.json": "quakes/20261219T130017Z/quakes.json"
+   },
+   "lastAttempt": "2026-12-19T13:00:17Z",
+   "nextTryAt": "2026-12-19T13:09:17Z",
+   "note": "",
+   "sizes": {
+    "quakes.json": 111542
+   },
+   "sourceTime": "2026-12-19T13:00:06Z",
+   "status": "ok",
+   "version": "20261219T130017Z"
+  },
+  "satcat": {
+   "cond": {},
+   "error": "satcat: the owner names come from the catalogue, which has not been built yet (it is fetched first, once a day)",
+   "failures": 1,
+   "lastAttempt": "2026-12-18T20:11:22Z",
+   "nextTryAt": "2026-12-19T20:11:22Z",
+   "status": "failing"
+  },
+  "satellites": {
+   "cond": {},
+   "error": "the satellite catalogue has not been built yet (it is fetched first, once a day)",
+   "failures": 4,
+   "lastAttempt": "2026-12-19T10:10:16Z",
+   "nextTryAt": "2026-12-20T02:10:16Z",
+   "status": "failing"
+  },
+  "spaceweather": {
+   "checkedAt": "2026-12-19T13:00:25Z",
+   "cond": {
+    "alerts": {
+     "etag": "W/\"5438-662fc32d3f7a2\"",
+     "expires": "2026-12-19T13:00:48Z",
+     "lastModified": "Sat, 19 Dec 2026 12:59:44 GMT"
+    },
+    "mag": {
+     "etag": "W/\"18cdeb-662fc2fc3a1ef\"",
+     "expires": "2026-12-19T13:01:07Z",
+     "lastModified": "Sat, 19 Dec 2026 12:58:52 GMT"
+    },
+    "wind": {
+     "etag": "W/\"2ace51-662fc2fc674a6\"",
+     "expires": "2026-12-19T13:01:02Z",
+     "lastModified": "Sat, 19 Dec 2026 12:58:53 GMT"
+    }
+   },
+   "count": 72,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2026-12-19T13:00:25Z",
+   "files": {
+    "spaceweather.json": "spaceweather/20261219T130025Z/spaceweather.json"
+   },
+   "lastAttempt": "2026-12-19T13:00:25Z",
+   "nextTryAt": "2026-12-19T13:09:25Z",
+   "note": "4 geomagnetic messages in the last 72 h",
+   "sizes": {
+    "spaceweather.json": 7184
+   },
+   "sourceTime": "2026-12-19T12:56:00Z",
+   "status": "ok",
+   "version": "20261219T130025Z"
+  },
+  "storms": {
+   "checkedAt": "2026-12-19T13:00:25Z",
+   "cond": {
+    "index": {
+     "etag": "\"18-6601c9b4b326f\"",
+     "expires": "2026-12-19T13:03:42Z",
+     "lastModified": "Thu, 12 Nov 2026 23:24:01 GMT"
+    }
+   },
+   "count": 0,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2026-12-19T13:00:25Z",
+   "files": {
+    "storms.json": "storms/20261219T130025Z/storms.json"
+   },
+   "lastAttempt": "2026-12-19T13:00:25Z",
+   "nextTryAt": "2026-12-19T13:14:25Z",
+   "note": "none active",
+   "sizes": {
+    "storms.json": 48
+   },
+   "sourceTime": "2026-12-19T13:00:25Z",
+   "status": "ok",
+   "version": "20261219T130025Z"
+  }
+ },
+ "halts": {},
+ "version": 1
+}

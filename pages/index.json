@@ -1,0 +1,216 @@
+{
+ "schema": 1,
+ "satellitesVersion": null,
+ "siteUrl": "https://zeninnov8.com",
+ "indexnowKey": "71ea331d76053b787c5d2066cbb22ae4",
+ "noindex": false,
+ "generator": "00302f3e18ac2d8db401df26dae209f3a29468688f28f69521e1f62729ebdbd1",
+ "built": "2026-12-19T13:00:32.767Z",
+ "feeds": {
+  "aurora": "20261219T130018Z",
+  "closeapproaches": "20261219T081053Z",
+  "clouds": "20261219T121105Z",
+  "events": "20261219T115052Z",
+  "fires": "20261219T124037Z",
+  "kp": "20261219T124022Z",
+  "launches": "20261219T121113Z",
+  "planes": "20261219T130025Z",
+  "quakes": "20261219T130017Z",
+  "spaceweather": "20261219T130025Z",
+  "storms": "20261219T130025Z"
+ },
+ "pages": {
+  "earthquakes-today/index.html": {
+   "feeds": {
+    "quakes": "20261219T130017Z"
+   },
+   "dataTime": "2026-12-19T13:00:06Z"
+  },
+  "aurora-tonight/index.html": {
+   "feeds": {
+    "kp": "20261219T124022Z",
+    "spaceweather": "20261219T130025Z",
+    "aurora": "20261219T130018Z"
+   },
+   "dataTime": "2026-12-19T12:56:00Z"
+  },
+  "asteroid-close-approaches/index.html": {
+   "feeds": {
+    "closeapproaches": "20261219T081053Z"
+   },
+   "dataTime": "2026-12-19T00:00:00Z"
+  },
+  "tropical-storms-now/index.html": {
+   "feeds": {
+    "storms": "20261219T130025Z",
+    "events": "20261219T115052Z"
+   },
+   "dataTime": "2026-12-19T00:00:00Z"
+  },
+  "wildfires-today/index.html": {
+   "feeds": {
+    "fires": "20261219T124037Z"
+   },
+   "dataTime": "2026-12-19T10:00:00Z"
+  },
+  "natural-disasters-now/index.html": {
+   "feeds": {
+    "events": "20261219T115052Z",
+    "storms": "20261219T130025Z"
+   },
+   "dataTime": "2026-12-19T10:29:47Z"
+  },
+  "rocket-launches/index.html": {
+   "feeds": {
+    "launches": "20261219T121113Z"
+   },
+   "dataTime": "2026-12-19T12:11:13Z"
+  },
+  "tonights-sky/index.html": {
+   "feeds": {
+    "clouds": "20261219T121105Z",
+    "utcDate": "2026-12-19"
+   },
+   "dataTime": "2026-12-19T11:31:53Z"
+  },
+  "tonights-sky/pune/index.html": {
+   "feeds": {
+    "clouds": "20261219T121105Z",
+    "utcDate": "2026-12-19"
+   },
+   "dataTime": "2026-12-19T11:22:07Z"
+  },
+  "tonights-sky/newyork/index.html": {
+   "feeds": {
+    "clouds": "20261219T121105Z",
+    "utcDate": "2026-12-19"
+   },
+   "dataTime": "2026-12-19T11:20:38Z"
+  },
+  "tonights-sky/london/index.html": {
+   "feeds": {
+    "clouds": "20261219T121105Z",
+    "utcDate": "2026-12-19"
+   },
+   "dataTime": "2026-12-19T11:22:06Z"
+  },
+  "tonights-sky/tromso/index.html": {
+   "feeds": {
+    "clouds": "20261219T121105Z",
+    "utcDate": "2026-12-19"
+   },
+   "dataTime": "2026-12-19T11:31:53Z"
+  },
+  "tonights-sky/tokyo/index.html": {
+   "feeds": {
+    "clouds": "20261219T121105Z",
+    "utcDate": "2026-12-19"
+   },
+   "dataTime": "2026-12-19T11:20:38Z"
+  },
+  "tonights-sky/sydney/index.html": {
+   "feeds": {
+    "clouds": "20261219T121105Z",
+    "utcDate": "2026-12-19"
+   },
+   "dataTime": "2026-12-19T11:22:06Z"
+  },
+  "right-now/index.html": {
+   "feeds": {
+    "aurora": "20261219T130018Z",
+    "closeapproaches": "20261219T081053Z",
+    "clouds": "20261219T121105Z",
+    "events": "20261219T115052Z",
+    "fires": "20261219T124037Z",
+    "kp": "20261219T124022Z",
+    "launches": "20261219T121113Z",
+    "quakes": "20261219T130017Z",
+    "spaceweather": "20261219T130025Z",
+    "storms": "20261219T130025Z"
+   },
+   "dataTime": "2026-12-19T13:00:06Z"
+  }
+ },
+ "files": {
+  "earthquakes-today/index.html": {
+   "sha256": "24fe4404cc8ad9c305327a6a02862e9ccff8ddf4e2927ca05e795ca19828e9f0",
+   "size": 100193,
+   "changed": "2026-12-19T13:00:32.767Z"
+  },
+  "aurora-tonight/index.html": {
+   "sha256": "d3a5e2b1cc6d202bcecd9dcfef1ee7ab704f6d1a8b9289934561d05155d8eab2",
+   "size": 95051,
+   "changed": "2026-12-19T13:00:32.767Z"
+  },
+  "asteroid-close-approaches/index.html": {
+   "sha256": "c6ab2d0e28947e3167d4b85e95880f0a99d40a8681f858132b393fcebe1fd442",
+   "size": 24233,
+   "changed": "2026-12-19T08:11:00.214Z"
+  },
+  "tropical-storms-now/index.html": {
+   "sha256": "3d5e9609067299fb24c5980154ce0ec9e66075110bbb84d420cd7be62aa8153f",
+   "size": 14331,
+   "changed": "2026-12-19T00:03:31.273Z"
+  },
+  "wildfires-today/index.html": {
+   "sha256": "164d303d852ebfb42f829fdd15dde7f291e11d508b4058f9a3052187620dd053",
+   "size": 124270,
+   "changed": "2026-12-19T12:40:41.731Z"
+  },
+  "natural-disasters-now/index.html": {
+   "sha256": "93ce613dac1f5cb968bfd7fe89acf0f5281bc57544855e429df6835d144b4ca2",
+   "size": 199263,
+   "changed": "2026-12-19T10:50:52.423Z"
+  },
+  "rocket-launches/index.html": {
+   "sha256": "5d0bf9585e30c5157a2f0f3edaff7c70ae0c8467d8f502a4cbeabe25248fa4bf",
+   "size": 75981,
+   "changed": "2026-12-19T12:11:15.272Z"
+  },
+  "tonights-sky/index.html": {
+   "sha256": "dec2de2952c9c80be4aef15a395b417994061046cb0f8782779cd69f2cca5639",
+   "size": 22261,
+   "changed": "2026-12-19T12:11:15.272Z"
+  },
+  "tonights-sky/pune/index.html": {
+   "sha256": "a8790d5a78d5a5f8933cc05d1ae008dba6475288eee1aadd1051a82757c85d22",
+   "size": 62234,
+   "changed": "2026-12-19T12:11:15.272Z"
+  },
+  "tonights-sky/newyork/index.html": {
+   "sha256": "427d0f676d7e6b05e71011fd56b5148acd80d845d35a98a14df2125af65ca9be",
+   "size": 50548,
+   "changed": "2026-12-19T12:11:15.272Z"
+  },
+  "tonights-sky/london/index.html": {
+   "sha256": "5ac652cf63d5836cdef475b014c81b9b0905ac3a7741981ef9e21eeaf8ce1107",
+   "size": 64226,
+   "changed": "2026-12-19T12:11:15.272Z"
+  },
+  "tonights-sky/tromso/index.html": {
+   "sha256": "eb0e316be0480fac2580f3dfdb6420f941c09f1b1280d070073eb38a39fd6fdc",
+   "size": 69705,
+   "changed": "2026-12-19T12:11:15.272Z"
+  },
+  "tonights-sky/tokyo/index.html": {
+   "sha256": "6a354c49ba28866a4f7075f047598039fc8c9f28d77cbcd61b54c6e086bebb69",
+   "size": 59407,
+   "changed": "2026-12-19T12:11:15.272Z"
+  },
+  "tonights-sky/sydney/index.html": {
+   "sha256": "c9810fc88635cdc02fbd6773f10ca798827094e2cdae98a0cb1d4828d3ed507f",
+   "size": 59113,
+   "changed": "2026-12-19T12:11:15.272Z"
+  },
+  "right-now/index.html": {
+   "sha256": "d39e2b77c09ec15e989c363c4b1593fe5c09f6ebe6a97b96f63f0f9b6de8eafe",
+   "size": 18581,
+   "changed": "2026-12-19T13:00:32.767Z"
+  },
+  "sitemap-live.xml": {
+   "sha256": "a13da72456b11a6d925b7611d88c3abcd0f3ce32b5b91cb2872a5010022682a6",
+   "size": 1674,
+   "changed": "2026-12-19T13:00:32.767Z"
+  }
+ }
+}
