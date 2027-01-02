@@ -1,0 +1,1 @@
+{"newest":"2027-01-02T15:48:00Z","cells":12126,"detections":109400,"lowConfidenceLeftOut":18870,"rows":128270,"bySatellite":{"N20":56251,"N21":53149},"cellDeg":0.25,"record":"uint16 latIndex, uint16 lonIndex, uint16 detections, float32 frpMw, uint16 minutesBeforeNewest; little endian; lat = -90 + index * cellDeg, lon = -180 + index * cellDeg (south-west corner of the cell)"}

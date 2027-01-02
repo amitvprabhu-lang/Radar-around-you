@@ -1,0 +1,828 @@
+{
+ "feeds": {
+  "aurora": {
+   "checkedAt": "2027-01-02T19:10:33Z",
+   "cond": {
+    "main": {
+     "etag": "W/\"e2259-6641af877a64a\"",
+     "expires": "2027-01-02T19:10:37Z",
+     "lastModified": "Sat, 02 Jan 2027 19:07:40 GMT"
+    }
+   },
+   "count": 20404,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2027-01-02T19:10:33Z",
+   "files": {
+    "aurora.bin": "aurora/20270102T191033Z/aurora.bin",
+    "aurora.json": "aurora/20270102T191033Z/aurora.json"
+   },
+   "lastAttempt": "2027-01-02T19:10:32Z",
+   "nextTryAt": "2027-01-02T19:24:33Z",
+   "note": "",
+   "sizes": {
+    "aurora.bin": 65160,
+    "aurora.json": 72
+   },
+   "sourceTime": "2027-01-02T19:02:00Z",
+   "status": "ok",
+   "version": "20270102T191033Z"
+  },
+  "catalogue": {
+   "checkedAt": "2027-01-02T00:53:01Z",
+   "cond": {
+    "gp:cosmos-1408-debris": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "gp:cosmos-2251-debris": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "gp:fengyun-1c-debris": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "gp:iridium-33-debris": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "owners": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:active": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:amateur": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:argos": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:beidou": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:cosmos-2251-debris": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:cubesat": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:dmc": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:education": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:engineering": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:eutelsat": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:fengyun-1c-debris": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:galileo": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:geo": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:geodetic": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:glo-ops": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:globalstar": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:gnss": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:gps-ops": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:hulianwang": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:intelsat": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:iridium-33-debris": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:iridium-NEXT": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:kuiper": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:last-30-days": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:military": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:oneweb": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:orbcomm": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:other-comm": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:planet": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:qianfan": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:radar": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:resource": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:sar": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:sarsat": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:satnogs": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:sbas": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:science": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:ses": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:spire": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:starlink": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:stations": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:tdrss": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:telesat": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:weather": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "satcat:x-comm": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "sites": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    }
+   },
+   "count": 23723,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2027-01-02T00:53:01Z",
+   "files": {},
+   "lastAttempt": "2027-01-02T00:50:10Z",
+   "nextTryAt": "2027-01-03T00:52:01Z",
+   "note": "44 groups, 132 owners, 42 launch sites",
+   "sizes": {
+    "catalogue.json.gz": 80991,
+    "debris.json.gz": 170800
+   },
+   "sourceTime": "2027-01-02T00:50:10Z",
+   "status": "ok"
+  },
+  "closeapproaches": {
+   "checkedAt": "2027-01-02T16:10:43Z",
+   "cond": {
+    "main": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    }
+   },
+   "count": 38,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2027-01-02T16:10:43Z",
+   "files": {
+    "closeapproaches.json": "closeapproaches/20270102T161043Z/closeapproaches.json"
+   },
+   "lastAttempt": "2027-01-02T16:10:43Z",
+   "nextTryAt": "2027-01-02T22:09:43Z",
+   "note": "closest: 2026 YM3 at 1.6 lunar distances",
+   "sizes": {
+    "closeapproaches.json": 7898
+   },
+   "sourceTime": "2027-01-02T16:10:43Z",
+   "status": "ok",
+   "version": "20270102T161043Z"
+  },
+  "clouds": {
+   "checkedAt": "2027-01-02T19:10:43Z",
+   "cond": {
+    "city:london": {
+     "etag": null,
+     "expires": "2027-01-02T19:25:44Z",
+     "lastModified": "Sat, 02 Jan 2027 18:54:21 GMT"
+    },
+    "city:newyork": {
+     "etag": null,
+     "expires": "2027-01-02T19:21:38Z",
+     "lastModified": "Sat, 02 Jan 2027 18:49:58 GMT"
+    },
+    "city:pune": {
+     "etag": null,
+     "expires": "2027-01-02T19:14:52Z",
+     "lastModified": "Sat, 02 Jan 2027 18:44:17 GMT"
+    },
+    "city:sydney": {
+     "etag": null,
+     "expires": "2027-01-02T19:36:58Z",
+     "lastModified": "Sat, 02 Jan 2027 19:05:09 GMT"
+    },
+    "city:tokyo": {
+     "etag": null,
+     "expires": "2027-01-02T19:13:58Z",
+     "lastModified": "Sat, 02 Jan 2027 18:42:12 GMT"
+    },
+    "city:tromso": {
+     "etag": null,
+     "expires": "2027-01-02T19:21:16Z",
+     "lastModified": "Sat, 02 Jan 2027 18:49:23 GMT"
+    }
+   },
+   "count": 6,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2027-01-02T19:10:43Z",
+   "files": {
+    "clouds.json": "clouds/20270102T191043Z/clouds.json"
+   },
+   "lastAttempt": "2027-01-02T19:10:33Z",
+   "nextTryAt": "2027-01-02T20:09:43Z",
+   "note": "6 of 6 places refreshed",
+   "sizes": {
+    "clouds.json": 12059
+   },
+   "sourceTime": "2027-01-02T18:27:56Z",
+   "status": "ok",
+   "version": "20270102T191043Z"
+  },
+  "events": {
+   "checkedAt": "2027-01-02T19:10:32Z",
+   "cond": {
+    "Green:1": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "Green:2": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "Green:3": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "Orange;Red:1": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    }
+   },
+   "count": 242,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2027-01-02T19:10:32Z",
+   "files": {
+    "events.json": "events/20270102T191032Z/events.json"
+   },
+   "lastAttempt": "2027-01-02T19:10:19Z",
+   "nextTryAt": "2027-01-02T19:24:32Z",
+   "note": "0 red, 4 orange",
+   "sizes": {
+    "events.json": 84780
+   },
+   "sourceTime": "2027-01-02T18:58:43Z",
+   "status": "ok",
+   "version": "20270102T191032Z"
+  },
+  "fires": {
+   "checkedAt": "2027-01-02T18:40:26Z",
+   "cond": {
+    "J1_VIIRS_C2_Global_24h.csv": {
+     "etag": "\"e3bb08a3aeab3c0d91b1b6b8ee65876b\"",
+     "expires": null,
+     "lastModified": "Sat, 02 Jan 2027 18:40:19 GMT"
+    },
+    "J2_VIIRS_C2_Global_24h.csv": {
+     "etag": "\"624db6253ba5de4940542e4f020d599c\"",
+     "expires": null,
+     "lastModified": "Sat, 02 Jan 2027 17:42:35 GMT"
+    },
+    "SUOMI_VIIRS_C2_Global_24h.csv": {
+     "etag": "\"cb29b22195c2bf4c59156adbc524a594\"",
+     "expires": null,
+     "lastModified": "Thu, 12 Nov 2026 15:49:29 GMT"
+    }
+   },
+   "count": 12126,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2027-01-02T18:40:26Z",
+   "files": {
+    "fires.bin": "fires/20270102T184026Z/fires.bin",
+    "fires.json": "fires/20270102T184026Z/fires.json"
+   },
+   "lastAttempt": "2027-01-02T18:40:21Z",
+   "nextTryAt": "2027-01-02T19:39:26Z",
+   "note": "109400 detections in 12126 cells",
+   "sizes": {
+    "fires.bin": 145512,
+    "fires.json": 377
+   },
+   "sourceTime": "2027-01-02T15:48:00Z",
+   "status": "ok",
+   "version": "20270102T184026Z"
+  },
+  "kp": {
+   "checkedAt": "2027-01-02T19:10:33Z",
+   "cond": {
+    "main": {
+     "etag": "W/\"12c3-6641b008a7040\"",
+     "expires": "2027-01-02T19:11:21Z",
+     "lastModified": "Sat, 02 Jan 2027 19:09:56 GMT"
+    }
+   },
+   "count": 16,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2027-01-02T19:10:33Z",
+   "files": {
+    "kp.json": "kp/20270102T191033Z/kp.json"
+   },
+   "lastAttempt": "2027-01-02T19:10:33Z",
+   "nextTryAt": "2027-01-02T19:39:33Z",
+   "note": "",
+   "sizes": {
+    "kp.json": 603
+   },
+   "sourceTime": "2027-01-02T15:00:00Z",
+   "status": "ok",
+   "version": "20270102T191033Z"
+  },
+  "launches": {
+   "checkedAt": "2027-01-02T19:10:52Z",
+   "cond": {
+    "main": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    }
+   },
+   "count": 30,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2027-01-02T19:10:52Z",
+   "files": {
+    "launches.json": "launches/20270102T191052Z/launches.json"
+   },
+   "lastAttempt": "2027-01-02T19:10:52Z",
+   "nextTryAt": "2027-01-02T20:09:52Z",
+   "note": "next: Falcon 9 Block 5 | Amazon Leo (LF-05) at 2027-01-07T23:59:00Z",
+   "sizes": {
+    "launches.json": 24261
+   },
+   "sourceTime": "2027-01-02T19:10:52Z",
+   "status": "ok",
+   "version": "20270102T191052Z"
+  },
+  "planes": {
+   "checkedAt": "2027-01-02T19:10:51Z",
+   "cond": {
+    "city:london": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "city:newyork": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "city:pune": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "city:sydney": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "city:tokyo": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "city:tromso": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    }
+   },
+   "count": 546,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2027-01-02T19:10:51Z",
+   "files": {
+    "planes.json": "planes/20270102T191051Z/planes.json"
+   },
+   "lastAttempt": "2027-01-02T19:10:43Z",
+   "nextTryAt": "2027-01-02T19:19:51Z",
+   "note": "6 of 6 places refreshed",
+   "sizes": {
+    "planes.json": 68017
+   },
+   "sourceTime": "2027-01-02T19:10:51Z",
+   "status": "ok",
+   "version": "20270102T191051Z"
+  },
+  "quakes": {
+   "checkedAt": "2027-01-02T19:10:19Z",
+   "cond": {
+    "main": {
+     "etag": null,
+     "expires": "2027-01-02T19:10:49Z",
+     "lastModified": "Sat, 02 Jan 2027 19:09:49 GMT"
+    }
+   },
+   "count": 348,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2027-01-02T19:10:19Z",
+   "files": {
+    "quakes.json": "quakes/20270102T191019Z/quakes.json"
+   },
+   "lastAttempt": "2027-01-02T19:10:19Z",
+   "nextTryAt": "2027-01-02T19:19:19Z",
+   "note": "",
+   "sizes": {
+    "quakes.json": 83550
+   },
+   "sourceTime": "2027-01-02T19:09:49Z",
+   "status": "ok",
+   "version": "20270102T191019Z"
+  },
+  "satcat": {
+   "bodySha256": "f5badd56f148d6aa688faf534bb988cafaaf71b6bb9a27bd25e5c4eeaec88963",
+   "checkedAt": "2027-01-02T00:10:59Z",
+   "cond": {
+    "main": {
+     "etag": "\"10e0cea74a9add1:0\"",
+     "expires": null,
+     "lastModified": "Fri, 01 Jan 2027 23:48:52 GMT"
+    }
+   },
+   "count": 35511,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2027-01-02T00:10:59Z",
+   "files": {
+    "o-ab.json": "satcat/20270102T001059Z/o-ab.json",
+    "o-argn.json": "satcat/20270102T001059Z/o-argn.json",
+    "o-aus.json": "satcat/20270102T001059Z/o-aus.json",
+    "o-bel.json": "satcat/20270102T001059Z/o-bel.json",
+    "o-braz.json": "satcat/20270102T001059Z/o-braz.json",
+    "o-ca.json": "satcat/20270102T001059Z/o-ca.json",
+    "o-chbz.json": "satcat/20270102T001059Z/o-chbz.json",
+    "o-cis.json": "satcat/20270102T001059Z/o-cis.json",
+    "o-den.json": "satcat/20270102T001059Z/o-den.json",
+    "o-egyp.json": "satcat/20270102T001059Z/o-egyp.json",
+    "o-esa.json": "satcat/20270102T001059Z/o-esa.json",
+    "o-eume.json": "satcat/20270102T001059Z/o-eume.json",
+    "o-eute.json": "satcat/20270102T001059Z/o-eute.json",
+    "o-fin.json": "satcat/20270102T001059Z/o-fin.json",
+    "o-fr.json": "satcat/20270102T001059Z/o-fr.json",
+    "o-ger.json": "satcat/20270102T001059Z/o-ger.json",
+    "o-glob.json": "satcat/20270102T001059Z/o-glob.json",
+    "o-grec.json": "satcat/20270102T001059Z/o-grec.json",
+    "o-im.json": "satcat/20270102T001059Z/o-im.json",
+    "o-ind.json": "satcat/20270102T001059Z/o-ind.json",
+    "o-indo.json": "satcat/20270102T001059Z/o-indo.json",
+    "o-iran.json": "satcat/20270102T001059Z/o-iran.json",
+    "o-isra.json": "satcat/20270102T001059Z/o-isra.json",
+    "o-it.json": "satcat/20270102T001059Z/o-it.json",
+    "o-itso.json": "satcat/20270102T001059Z/o-itso.json",
+    "o-jpn.json": "satcat/20270102T001059Z/o-jpn.json",
+    "o-luxe.json": "satcat/20270102T001059Z/o-luxe.json",
+    "o-mala.json": "satcat/20270102T001059Z/o-mala.json",
+    "o-neth.json": "satcat/20270102T001059Z/o-neth.json",
+    "o-nor.json": "satcat/20270102T001059Z/o-nor.json",
+    "o-o3b.json": "satcat/20270102T001059Z/o-o3b.json",
+    "o-orb.json": "satcat/20270102T001059Z/o-orb.json",
+    "o-paki.json": "satcat/20270102T001059Z/o-paki.json",
+    "o-pol.json": "satcat/20270102T001059Z/o-pol.json",
+    "o-por.json": "satcat/20270102T001059Z/o-por.json",
+    "o-prc.json": "satcat/20270102T001059Z/o-prc.json",
+    "o-roc.json": "satcat/20270102T001059Z/o-roc.json",
+    "o-saud.json": "satcat/20270102T001059Z/o-saud.json",
+    "o-seal.json": "satcat/20270102T001059Z/o-seal.json",
+    "o-ses.json": "satcat/20270102T001059Z/o-ses.json",
+    "o-sing.json": "satcat/20270102T001059Z/o-sing.json",
+    "o-skor.json": "satcat/20270102T001059Z/o-skor.json",
+    "o-spn.json": "satcat/20270102T001059Z/o-spn.json",
+    "o-swed.json": "satcat/20270102T001059Z/o-swed.json",
+    "o-tbd.json": "satcat/20270102T001059Z/o-tbd.json",
+    "o-thai.json": "satcat/20270102T001059Z/o-thai.json",
+    "o-turk.json": "satcat/20270102T001059Z/o-turk.json",
+    "o-uae.json": "satcat/20270102T001059Z/o-uae.json",
+    "o-uk.json": "satcat/20270102T001059Z/o-uk.json",
+    "o-us.json": "satcat/20270102T001059Z/o-us.json",
+    "summary.json": "satcat/20270102T001059Z/summary.json"
+   },
+   "lastAttempt": "2027-01-02T00:10:54Z",
+   "nextTryAt": "2027-01-03T00:09:59Z",
+   "note": "35511 objects in Earth orbit, 130 owners, 50 owner files",
+   "sizes": {
+    "o-ab.json": 1786,
+    "o-argn.json": 3528,
+    "o-aus.json": 3823,
+    "o-bel.json": 996,
+    "o-braz.json": 2185,
+    "o-ca.json": 7232,
+    "o-chbz.json": 1219,
+    "o-cis.json": 579205,
+    "o-den.json": 1013,
+    "o-egyp.json": 1387,
+    "o-esa.json": 10826,
+    "o-eume.json": 2171,
+    "o-eute.json": 6090,
+    "o-fin.json": 2901,
+    "o-fr.json": 55997,
+    "o-ger.json": 8946,
+    "o-glob.json": 7959,
+    "o-grec.json": 2333,
+    "o-im.json": 2084,
+    "o-ind.json": 16425,
+    "o-indo.json": 1996,
+    "o-iran.json": 1486,
+    "o-isra.json": 2185,
+    "o-it.json": 10035,
+    "o-itso.json": 14356,
+    "o-jpn.json": 27749,
+    "o-luxe.json": 1204,
+    "o-mala.json": 1279,
+    "o-neth.json": 1303,
+    "o-nor.json": 2447,
+    "o-o3b.json": 3008,
+    "o-orb.json": 5871,
+    "o-paki.json": 1116,
+    "o-pol.json": 1536,
+    "o-por.json": 1333,
+    "o-prc.json": 542126,
+    "o-roc.json": 3318,
+    "o-saud.json": 1660,
+    "o-seal.json": 3205,
+    "o-ses.json": 6111,
+    "o-sing.json": 1978,
+    "o-skor.json": 7591,
+    "o-spn.json": 6141,
+    "o-swed.json": 1306,
+    "o-tbd.json": 12822,
+    "o-thai.json": 1155,
+    "o-turk.json": 4008,
+    "o-uae.json": 2230,
+    "o-uk.json": 65351,
+    "o-us.json": 1617821,
+    "summary.json": 24809
+   },
+   "sourceTime": "2027-01-01T23:48:52Z",
+   "status": "ok",
+   "version": "20270102T001059Z"
+  },
+  "satellites": {
+   "checkedAt": "2027-01-02T19:10:19Z",
+   "cond": {
+    "gp:active": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "gp:stations": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    },
+    "gp:visual": {
+     "etag": null,
+     "expires": null,
+     "lastModified": null
+    }
+   },
+   "count": 19687,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2027-01-02T19:10:19Z",
+   "files": {
+    "details.bin": "satellites/20270102T191019Z/details.bin",
+    "ids.bin": "satellites/20270102T191019Z/ids.bin",
+    "names.txt": "satellites/20270102T191019Z/names.txt",
+    "precise.json": "satellites/20270102T191019Z/precise.json",
+    "satmeta.json": "satellites/20270102T191019Z/satmeta.json",
+    "swarm.bin": "satellites/20270102T191019Z/swarm.bin"
+   },
+   "lastAttempt": "2027-01-02T19:10:11Z",
+   "nextTryAt": "2027-01-02T21:09:19Z",
+   "note": "238 exact orbits, 194 launched in the last 30 days, median element age 10.8 h",
+   "sizes": {
+    "details.bin": 157496,
+    "ids.bin": 78748,
+    "names.txt": 285539,
+    "precise.json": 28799,
+    "satmeta.json": 5686,
+    "swarm.bin": 393740
+   },
+   "sourceTime": "2027-01-02T17:07:06Z",
+   "status": "ok",
+   "version": "20270102T191019Z"
+  },
+  "spaceweather": {
+   "checkedAt": "2027-01-02T19:10:51Z",
+   "cond": {
+    "alerts": {
+     "etag": "W/\"d52a-6641b008a9b39\"",
+     "expires": "2027-01-02T19:11:24Z",
+     "lastModified": "Sat, 02 Jan 2027 19:09:56 GMT"
+    },
+    "mag": {
+     "etag": "W/\"1a9953-6641afeb884de\"",
+     "expires": "2027-01-02T19:11:37Z",
+     "lastModified": "Sat, 02 Jan 2027 19:09:25 GMT"
+    },
+    "wind": {
+     "etag": "W/\"2d2888-6641afeb77369\"",
+     "expires": "2027-01-02T19:11:35Z",
+     "lastModified": "Sat, 02 Jan 2027 19:09:25 GMT"
+    }
+   },
+   "count": 72,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2027-01-02T19:10:51Z",
+   "files": {
+    "spaceweather.json": "spaceweather/20270102T191051Z/spaceweather.json"
+   },
+   "lastAttempt": "2027-01-02T19:10:51Z",
+   "nextTryAt": "2027-01-02T19:19:51Z",
+   "note": "9 geomagnetic messages in the last 72 h",
+   "sizes": {
+    "spaceweather.json": 9163
+   },
+   "sourceTime": "2027-01-02T19:06:00Z",
+   "status": "ok",
+   "version": "20270102T191051Z"
+  },
+  "storms": {
+   "checkedAt": "2027-01-02T19:10:52Z",
+   "cond": {
+    "index": {
+     "etag": "\"18-6601c9b4b326f\"",
+     "expires": "2027-01-02T19:14:56Z",
+     "lastModified": "Thu, 12 Nov 2026 23:24:01 GMT"
+    }
+   },
+   "count": 0,
+   "error": null,
+   "failures": 0,
+   "fetchedAt": "2027-01-02T19:10:52Z",
+   "files": {
+    "storms.json": "storms/20270102T191052Z/storms.json"
+   },
+   "lastAttempt": "2027-01-02T19:10:51Z",
+   "nextTryAt": "2027-01-02T19:24:52Z",
+   "note": "none active",
+   "sizes": {
+    "storms.json": 48
+   },
+   "sourceTime": "2027-01-02T19:10:51Z",
+   "status": "ok",
+   "version": "20270102T191052Z"
+  }
+ },
+ "halts": {},
+ "version": 1
+}

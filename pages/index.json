@@ -1,0 +1,591 @@
+{
+ "schema": 1,
+ "satellitesVersion": "20270102T191019Z",
+ "siteUrl": "https://zeninnov8.com",
+ "indexnowKey": "71ea331d76053b787c5d2066cbb22ae4",
+ "noindex": false,
+ "generator": "00302f3e18ac2d8db401df26dae209f3a29468688f28f69521e1f62729ebdbd1",
+ "built": "2027-01-02T19:10:53.989Z",
+ "feeds": {
+  "aurora": "20270102T191033Z",
+  "closeapproaches": "20270102T161043Z",
+  "clouds": "20270102T191043Z",
+  "events": "20270102T191032Z",
+  "fires": "20270102T184026Z",
+  "kp": "20270102T191033Z",
+  "launches": "20270102T191052Z",
+  "planes": "20270102T191051Z",
+  "quakes": "20270102T191019Z",
+  "satcat": "20270102T001059Z",
+  "satellites": "20270102T191019Z",
+  "spaceweather": "20270102T191051Z",
+  "storms": "20270102T191052Z"
+ },
+ "pages": {
+  "how-many-satellites-in-orbit/index.html": {
+   "feeds": {
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T19:10:19Z"
+  },
+  "satellites-by-country/index.html": {
+   "feeds": {
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T19:10:19Z"
+  },
+  "satellites-by-country/united-states/index.html": {
+   "feeds": {
+    "satellites": "20270102T191019Z",
+    "satcat": "20270102T001059Z"
+   },
+   "dataTime": "2027-01-02T19:10:19Z"
+  },
+  "satellites-by-country/china/index.html": {
+   "feeds": {
+    "satellites": "20270102T191019Z",
+    "satcat": "20270102T001059Z"
+   },
+   "dataTime": "2027-01-02T19:10:19Z"
+  },
+  "satellites-by-country/united-kingdom/index.html": {
+   "feeds": {
+    "satellites": "20270102T191019Z",
+    "satcat": "20270102T001059Z"
+   },
+   "dataTime": "2027-01-02T19:10:19Z"
+  },
+  "satellites-by-country/cis-former-ussr/index.html": {
+   "feeds": {
+    "satellites": "20270102T191019Z",
+    "satcat": "20270102T001059Z"
+   },
+   "dataTime": "2027-01-02T19:10:19Z"
+  },
+  "satellites-by-country/japan/index.html": {
+   "feeds": {
+    "satellites": "20270102T191019Z",
+    "satcat": "20270102T001059Z"
+   },
+   "dataTime": "2027-01-02T19:10:19Z"
+  },
+  "earthquakes-today/index.html": {
+   "feeds": {
+    "quakes": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T19:09:49Z"
+  },
+  "aurora-tonight/index.html": {
+   "feeds": {
+    "kp": "20270102T191033Z",
+    "spaceweather": "20270102T191051Z",
+    "aurora": "20270102T191033Z"
+   },
+   "dataTime": "2027-01-02T19:06:00Z"
+  },
+  "asteroid-close-approaches/index.html": {
+   "feeds": {
+    "closeapproaches": "20270102T161043Z"
+   },
+   "dataTime": "2027-01-02T00:00:00Z"
+  },
+  "tropical-storms-now/index.html": {
+   "feeds": {
+    "storms": "20270102T191052Z",
+    "events": "20270102T191032Z"
+   },
+   "dataTime": "2027-01-02T00:00:00Z"
+  },
+  "wildfires-today/index.html": {
+   "feeds": {
+    "fires": "20270102T184026Z"
+   },
+   "dataTime": "2027-01-02T15:48:00Z"
+  },
+  "starlink-tracker/index.html": {
+   "feeds": {
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T19:10:19Z"
+  },
+  "natural-disasters-now/index.html": {
+   "feeds": {
+    "events": "20270102T191032Z",
+    "storms": "20270102T191052Z"
+   },
+   "dataTime": "2027-01-02T18:58:43Z"
+  },
+  "rocket-launches/index.html": {
+   "feeds": {
+    "launches": "20270102T191052Z"
+   },
+   "dataTime": "2027-01-02T19:10:52Z"
+  },
+  "tonights-sky/index.html": {
+   "feeds": {
+    "clouds": "20270102T191043Z",
+    "satellites": "20270102T191019Z",
+    "utcDate": "2027-01-02"
+   },
+   "dataTime": "2027-01-02T18:27:56Z"
+  },
+  "tonights-sky/pune/index.html": {
+   "feeds": {
+    "clouds": "20270102T191043Z",
+    "satellites": "20270102T191019Z",
+    "utcDate": "2027-01-02"
+   },
+   "dataTime": "2027-01-02T17:20:38Z"
+  },
+  "tonights-sky/newyork/index.html": {
+   "feeds": {
+    "clouds": "20270102T191043Z",
+    "satellites": "20270102T191019Z",
+    "utcDate": "2027-01-02"
+   },
+   "dataTime": "2027-01-02T17:20:38Z"
+  },
+  "tonights-sky/london/index.html": {
+   "feeds": {
+    "clouds": "20270102T191043Z",
+    "satellites": "20270102T191019Z",
+    "utcDate": "2027-01-02"
+   },
+   "dataTime": "2027-01-02T17:20:38Z"
+  },
+  "tonights-sky/tromso/index.html": {
+   "feeds": {
+    "clouds": "20270102T191043Z",
+    "satellites": "20270102T191019Z",
+    "utcDate": "2027-01-02"
+   },
+   "dataTime": "2027-01-02T18:27:56Z"
+  },
+  "tonights-sky/tokyo/index.html": {
+   "feeds": {
+    "clouds": "20270102T191043Z",
+    "satellites": "20270102T191019Z",
+    "utcDate": "2027-01-02"
+   },
+   "dataTime": "2027-01-02T17:20:38Z"
+  },
+  "tonights-sky/sydney/index.html": {
+   "feeds": {
+    "clouds": "20270102T191043Z",
+    "satellites": "20270102T191019Z",
+    "utcDate": "2027-01-02"
+   },
+   "dataTime": "2027-01-02T17:20:38Z"
+  },
+  "iss-today/index.html": {
+   "feeds": {
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T19:10:19Z"
+  },
+  "satellites-and-debris-by-country/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "d94107169cda4be8da7175adb2414d38"
+  },
+  "satellites-by-country/france/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "ca85710f8d3dba46153d74ec0d13ad34"
+  },
+  "satellites-by-country/india/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "5f69e3112c074c3717e4ea45f521e96a"
+  },
+  "satellites-by-country/intelsat/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "2d78d78720459b89bab65d1a6733958f"
+  },
+  "satellites-by-country/european-space-agency/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "5d5735de975fb665cdf421938bfd57d6"
+  },
+  "satellites-by-country/germany/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "72041c510f67df37dccd655b13fa6d81"
+  },
+  "satellites-by-country/italy/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "1537b092dec8ec09c3bd88d97f411356"
+  },
+  "satellites-by-country/globalstar/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "105a91dbccf2a2bcd3b4d0235593a1b9"
+  },
+  "satellites-by-country/canada/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "17edd1d1ba8d0dbd7bd3d3fa32db2c55"
+  },
+  "satellites-by-country/south-korea/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "09c3aabc4704b626d07d70b1e331fdcc"
+  },
+  "satellites-by-country/ses/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "f17b85b50deb53ca3d8286ddebf75f71"
+  },
+  "satellites-by-country/orbcomm/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "710daba34147b61dd0370483b465434d"
+  },
+  "satellites-by-country/spain/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "ca69eb4e29f84bbd1cf8aab2dedfbdb5"
+  },
+  "satellites-by-country/eutelsat/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "4a3b2d9d65ebb77ff36dfb7709660b77"
+  },
+  "satellites-by-country/turkiye/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "d11176c7b3840fb113dd6d071e1cdc91"
+  },
+  "satellites-by-country/australia/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "8c4561ff61e967103bef3e477c224810"
+  },
+  "satellites-by-country/taiwan/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "0703ab9e3f538a94ca0a6e996927abb0"
+  },
+  "satellites-by-country/sea-launch/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "9b881f72d1682aec04079210966e493a"
+  },
+  "satellites-by-country/argentina/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "a90f47ca1492f353571531b96d69a8e1"
+  },
+  "satellites-by-country/o3b-networks/index.html": {
+   "feeds": {
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z"
+   },
+   "dataTime": "2027-01-02T13:10:18Z",
+   "contentKey": "a6e20cb62d6198cc00f72dd236a43578"
+  },
+  "right-now/index.html": {
+   "feeds": {
+    "aurora": "20270102T191033Z",
+    "closeapproaches": "20270102T161043Z",
+    "clouds": "20270102T191043Z",
+    "events": "20270102T191032Z",
+    "fires": "20270102T184026Z",
+    "kp": "20270102T191033Z",
+    "launches": "20270102T191052Z",
+    "quakes": "20270102T191019Z",
+    "satcat": "20270102T001059Z",
+    "satellites": "20270102T191019Z",
+    "spaceweather": "20270102T191051Z",
+    "storms": "20270102T191052Z"
+   },
+   "dataTime": "2027-01-02T19:10:52Z"
+  }
+ },
+ "files": {
+  "how-many-satellites-in-orbit/index.html": {
+   "sha256": "c2770e658d79d59096645f805fd8ba1d350e17805d6d469faee81b9d0cb93785",
+   "size": 31353,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/index.html": {
+   "sha256": "560f496dd0071dd2bca98160d4e0c65ed01b890b193197285fc99dbe3c53c990",
+   "size": 35132,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/united-states/index.html": {
+   "sha256": "e4581d51a31e20ada4747354fc0e8f5c62f14c4415468c478082725fb737fe22",
+   "size": 268021,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/china/index.html": {
+   "sha256": "ef17a494a69d40443815342067902ab86a94f1a0bc0622df6660863ccfac4117",
+   "size": 146144,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/united-kingdom/index.html": {
+   "sha256": "c64a66bdcb22d248d4a07e5d0c0ac13b82e741a1d0c3d7c2ad03c40b484266e7",
+   "size": 127101,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/cis-former-ussr/index.html": {
+   "sha256": "e2b41869689694f29259835892733f9b7b7f6337cf7f339a76d890a947e530e1",
+   "size": 132047,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/japan/index.html": {
+   "sha256": "5197770d061cb3ac02d7ebaa7788c73b118500e179b5e1dad48170672f416e83",
+   "size": 127141,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "earthquakes-today/index.html": {
+   "sha256": "7246caa8805fd0169a896d8aee1606ba38c39463ab5f661d70f0b72f7bd5da05",
+   "size": 100108,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "aurora-tonight/index.html": {
+   "sha256": "08769f781b3309778d1ff0b9db39490f5ed24fb53d929e2c7738edd114dd0a93",
+   "size": 101283,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "asteroid-close-approaches/index.html": {
+   "sha256": "5327cce968da6cbb3467fc57ced4b8ab957da25c29366562bd6bbca49aac2e41",
+   "size": 24076,
+   "changed": "2027-01-02T16:10:45.555Z"
+  },
+  "tropical-storms-now/index.html": {
+   "sha256": "d5d9a5673a2befa8b2ade9c3c6dd5dc6b607a9eb6c6778a8816294a01ff48499",
+   "size": 14141,
+   "changed": "2027-01-02T14:10:56.346Z"
+  },
+  "wildfires-today/index.html": {
+   "sha256": "c2675d68149e767dcae9c59bbfdbc62fef6729bf528af812091f8f281acff691",
+   "size": 124075,
+   "changed": "2027-01-02T18:40:29.341Z"
+  },
+  "starlink-tracker/index.html": {
+   "sha256": "16f19337f0afe68d9ac2b5a19abf6cf2624895b0f7079c8dd623aedea1250c50",
+   "size": 175120,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "natural-disasters-now/index.html": {
+   "sha256": "8a0afb9e59af09bb475db56d9b0658ca14f09b6c1119ffad80892bd2d3835ac6",
+   "size": 149977,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "rocket-launches/index.html": {
+   "sha256": "64b807659f083f49222d9d74905ff61cc07ec946f8eb2a3f7dffc3353e471b22",
+   "size": 75588,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "tonights-sky/index.html": {
+   "sha256": "da16b059207978b7c85411b51b83f4a26aecc0abec38e78c4fec169ef7dc5b89",
+   "size": 22550,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "tonights-sky/pune/index.html": {
+   "sha256": "91b3b7c7605cd15ddf7cfde625cd3628d2e924eb1c91b128a919555923ab3ad4",
+   "size": 60395,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "tonights-sky/newyork/index.html": {
+   "sha256": "d5abe4c03dd7215e9baa4d13da4e3c10bf572b749b8681acf3c17df5f6730ce5",
+   "size": 67826,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "tonights-sky/london/index.html": {
+   "sha256": "9f14859792084d8551bfd325d2d17e196721c4d203bc7a52ba09bede103a8273",
+   "size": 68220,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "tonights-sky/tromso/index.html": {
+   "sha256": "4578ed0385a53bf462f6003b40eb9168dc0baf4ed195ab6a68320201aeea4f53",
+   "size": 69689,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "tonights-sky/tokyo/index.html": {
+   "sha256": "315929ab95a7450fcf87c95be3f541c6d52469bb22352043da4a65659c04b755",
+   "size": 56838,
+   "changed": "2027-01-02T18:10:45.512Z"
+  },
+  "tonights-sky/sydney/index.html": {
+   "sha256": "8efce5f4b17c3e62c1598e33ab8babc065611d4ee03572863b66a533edd1e10d",
+   "size": 56267,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "iss-today/index.html": {
+   "sha256": "f1c85f0da77dd47f73be86156eda021170e2e3c37e5652be5314c57809eb0c33",
+   "size": 100161,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-and-debris-by-country/index.html": {
+   "sha256": "7393cbfa5ca663e522feebf36ae40168346a97cf51622d7106ccbd606108a1d2",
+   "size": 65820,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/france/index.html": {
+   "sha256": "9e0c024bbc18c2b3b9f0ec69946dc1f1ea56d2daa52b9369131e6551f7ca07fa",
+   "size": 46490,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/india/index.html": {
+   "sha256": "4978e091c95ee31ef02c983f6af966c8b0fc4015abb344cf180bd03d69e2cfc2",
+   "size": 45901,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/intelsat/index.html": {
+   "sha256": "72b2d730f07303f8c86bb5dcb19617c6f14b092aaacd726b6879f748cef7bb18",
+   "size": 45915,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/european-space-agency/index.html": {
+   "sha256": "02ffd965ab946acd5c230c46f1591470ee870a427b8c02ef6a31794dfeec57be",
+   "size": 43289,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/germany/index.html": {
+   "sha256": "c00fa65141227eb8460b230f907490cfebc00db54836b6fd9a2a36b74a68efe4",
+   "size": 43840,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/italy/index.html": {
+   "sha256": "d84026a63345790c8485b9bdea2033a1c66473c1e482b7ed577dcb2490c28037",
+   "size": 38527,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/globalstar/index.html": {
+   "sha256": "de41dcb0161e5bd05f763223b91c94339f0459ab0a273513f228624193c53fb2",
+   "size": 38984,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/canada/index.html": {
+   "sha256": "eaac417c4b8769c09e7ff1774d633db263c3a08b131fe1965c66a35327e721ac",
+   "size": 40791,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/south-korea/index.html": {
+   "sha256": "d008ab8724f67cf60c880cac8453cec41c19d5b49b24e51c2eb038b02e5b4b2d",
+   "size": 38987,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/ses/index.html": {
+   "sha256": "4a262352e8a6a0c8d9d1a1e228609655ebf9be3c6712659ac8728f63eb86661d",
+   "size": 43419,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/orbcomm/index.html": {
+   "sha256": "4c2c217f3935ede294101be6b960fce058b813469b149355a8349dacdd49b6e8",
+   "size": 40612,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/spain/index.html": {
+   "sha256": "8cbd8227bea44dabea1ebe7c57582b8a37d1034e628f183ae57bec08276bf147",
+   "size": 43399,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/eutelsat/index.html": {
+   "sha256": "2cbc9807d96323cd423ee3fa8c570ccded88ab900fbe8ecb7f137d800d63fb3a",
+   "size": 44203,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/turkiye/index.html": {
+   "sha256": "b2ce51b04b457ddedd022fc374f399c7d1c65d1f6266480fd038bf5d3e52a79b",
+   "size": 41700,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/australia/index.html": {
+   "sha256": "69478a08312c0725ffee8f223122282445e2ff381641ee0c152f53668bb77afa",
+   "size": 42145,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/taiwan/index.html": {
+   "sha256": "32ad91fd17f2450f2f1bbfbde6f059db4bf854f1419e52002db7364b13d2b04f",
+   "size": 39316,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/sea-launch/index.html": {
+   "sha256": "01005998f693fc7f91cd599bd83275d35078fd0194feafe68c7e65775070b6cc",
+   "size": 40136,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/argentina/index.html": {
+   "sha256": "509e74484853d7e31cd1e453795b38563094b7b435c8abe95cbb51c63a7764c2",
+   "size": 39860,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "satellites-by-country/o3b-networks/index.html": {
+   "sha256": "7b8c6f96edc1b422495833fc7ae7661b2e30e050074644bbc44dd3888114f4e8",
+   "size": 38236,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "right-now/index.html": {
+   "sha256": "c2957647385b2837ca87c7f88dd358d021805a69ce4fd682c55db8d460953c5a",
+   "size": 20606,
+   "changed": "2027-01-02T19:10:53.989Z"
+  },
+  "sitemap-live.xml": {
+   "sha256": "dbff2e86b576ad66965c38c9cbe8d45c95b0069a5c65cf4cafb7870655088f1c",
+   "size": 5038,
+   "changed": "2027-01-02T19:10:53.989Z"
+  }
+ }
+}
